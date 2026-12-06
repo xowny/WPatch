@@ -16,9 +16,9 @@ WWE 2K23/
 |---|---|
 | `Enabled` | Master switch. 0 turns every tweak off without touching the rest of the file. |
 | `ConfigVersion` | Format version of the INI. Leave it alone. |
-| `SkipIntroMovies` | Fast-forward the long startup films. |
+| `SkipIntroMovies` | Fast forward the long startup films. |
 | `IntroWindowSeconds` | How hard films inside the first N seconds are fast-forwarded. Range 0-600. |
-| `SkipMovieNames` | Fast-forward specific films by name fragment, anywhere in the game. |
+| `SkipMovieNames` | Fast forward specific films by name fragment, anywhere in the game. |
 | `FastFailDeadServers` | Stop retrying dead online servers so the loading screen keeps moving. |
 | `FixMessagePump` | Remove the stall that makes the loading screen update slowly. |
 | `DisableCrashUpload` | Keep crash reports on your disk instead of sending them to a service that no longer exists. |
@@ -26,19 +26,19 @@ WWE 2K23/
 | `FixEventLeak` | Release internal event objects that leak over a long session. |
 | `CacheMarkerNames` | Reuse loaded name text instead of rebuilding it, which cuts repeated stutter. |
 | `ParallelAssetDecompress` | Decompress game data on all cores instead of one at a time. |
-| `FixMovesInit` | Skip the per-launch rebuild of saved move data. |
-| `SkipBenchmarkProbe` | Stop the per-launch disk scan for a benchmarking tool. |
-| `SkipBinkSkipDecode` | Make Bink fast-forward much faster, including the game's own catch-up when video falls behind. |
+| `FixMovesInit` | Skip the per launch rebuild of saved move data. |
+| `SkipBenchmarkProbe` | Stop the per launch disk scan for a benchmarking tool. |
+| `SkipBinkSkipDecode` | Make Bink fast forward much faster, including the game's own catch up when video falls behind. |
 | `ChainsawSfxFix` | Stop a looping sound event that leaked out. |
 | `GuardRawInputFailure` | A failed mouse or controller read counts as no movement instead of repeating the last one. |
-| `ClampErrorNameIndex` | Keep an error-name lookup inside the table, closing a crash-or-garbage path. |
-| `ClampBodyPartIndex` | Keep the creation suite's body-part lookup inside its 20-name list. |
-| `DisableRedirectFollow` | Stop re-sending a web request after a redirect status. |
-| `WrapReplayCounter` | Keep saved highlights inside the game's 100-name file limit instead of filling the folder forever. |
+| `ClampErrorNameIndex` | Keep an error name lookup inside the table, closing a crash or garbage path. |
+| `ClampBodyPartIndex` | Keep the creation suite's body part lookup inside its 20 name list. |
+| `DisableRedirectFollow` | Stop re sending a web request after a redirect status. |
+| `WrapReplayCounter` | Keep saved highlights inside the game's 100 name file limit instead of filling the folder forever. |
 | `MuteGatesFirst` | Check whether a sound is muted before looking up the event, not after. |
 | `SkipDeadMovieCs` | Remove a useless lock that runs during every movie. |
 | `DumpDecodedOodle` | Diagnostic. Writes decompressed game data to disk. Off by default. |
-| `D3D12PsoSubstitute` | Arms engine-level shader substitution. Unfinished. Leave at 0. |
+| `D3D12PsoSubstitute` | Arms engine level shader substitution. Unfinished. Leave at 0. |
 | `Diagnostics` | Writes a progress snapshot to the log every ten seconds for the first three minutes. |
 
 `WPatch.ini` documents each key where it is used, including what the game does
@@ -51,6 +51,7 @@ when the key is off. Read that file rather than this one.
   a loader and does not install itself.
 * One specific game build. WPatch checks the size and SHA-256 of
   `WWE2K23_x64.exe` at load time and refuses anything else:
+* The .exe needed: https://drive.proton.me/urls/3YZH32D68W#cz4w5fGbILIG
 
   ```
   size    60,611,944 bytes
@@ -94,7 +95,7 @@ Delete `WPatch.asi`. The game runs as it shipped. `WPatch.ini` and
 bash build.sh
 ```
 
-Needs clang++ and lld-link from LLVM, the Windows SDK import libraries, and
+Needs clang++ and lld link from LLVM, the Windows SDK import libraries, and
 Git Bash. Success prints `BUILD-OK`. These run before it does:
 
 | Check | What it catches |
@@ -118,7 +119,7 @@ and the ledger. Toolchain versions are in `docs/BUILD-RUN.md`.
 | `src/patches/` | one module per area of the game |
 | `src/d3d12/` | engine-level render work: pipeline hooks, root signatures |
 | `src/dxil/` | DXIL container parsing |
-| `src/generated/` | checked-in DXIL blobs, generated vtable index |
+| `src/generated/` | checked in DXIL blobs, generated vtable index |
 | `tools/` | gate checks, validators, analysis scripts |
 | `docs/` | build notes, status map, changelog, findings ledger |
 
