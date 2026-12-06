@@ -76,7 +76,7 @@ build id and the game build:
 
 ```
 WPatch 0.15.0
-self: build id=0x49ee3777 ...
+self: build id=0xe35f55e1 ...
 host: game version=1.0.0.0
 ini: ... bytes, 26 keys applied, 0 keys ignored, 0 duplicates
 ```

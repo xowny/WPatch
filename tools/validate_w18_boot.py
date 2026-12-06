@@ -105,8 +105,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAME = r"C:/Program Files (x86)/Steam/steamapps/common/WWE 2K23"
 LIVE_LOG = os.path.join(GAME, "WPatch.log")
 DEPLOYED_ASI = os.path.join(GAME, "WPatch.asi")
-ARTIFACT = os.path.join(ROOT, "analysis", "artifacts", "WPatch.asi.0x49ee3777")
+ARTIFACT = os.path.join(ROOT, "analysis", "artifacts", "WPatch.asi.0xe35f55e1")
 #
+# REPOINTED 2026-12-07 (wave 50) to 0xe35f55e1 - the refusal-row log lines carry a colon; the repo no longer ships the shader or ReShade sources
+#
+# Pinned by tools/repoint_doc_facts.py from build/build-receipt.txt, and
+# only after the archive it names was verified byte-identical to
+# build/WPatch.asi. The blocks BELOW this one are untouched and in their
+# original order. That is the whole point of prepending: a repoint that
+# REPLACED the stack above it would destroy the record of what the previous
+# build carried, and this file has no version control behind it, so a lost
+# block is a lost block.
 # REPOINTED 2026-10-05 (wave 49) to 0x49ee3777 - the capture path now says so when
 # it is switched off. main.cpp gates the ENTIRE engine-level census behind
 # Diagnostics, so a boot with that key at 0 installs no device patch, no

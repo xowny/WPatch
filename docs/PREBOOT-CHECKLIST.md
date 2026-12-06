@@ -11,10 +11,10 @@ record, not restated, so their age stays visible.
 
 | | |
 |---|---|
-| artifact | `build/WPatch.asi`: **385024 bytes**, sha256[:16] `c23a3c782e8338b5`, build id **`0x49ee3777`** |
+| artifact | `build/WPatch.asi`: **385024 bytes**, sha256[:16] `ed10c92e311d5921`, build id **`0xe35f55e1`** |
 | selftest | **1155 passed, 0 failed** |
-| gates | **66 of 66 gates passed**, `ALL-STATIC-GATES-PASSED` (re-run 2026-10-05, after the 2D-route retirement dropped G39: see below). That number describes the last full run, before `reshade/` was removed; the ReShade effect gates went with it, so the suite now runs 48 gates and this receipt has not been regenerated. The count fell from 67 because `G39 sss installer against scratch copies` was **removed, not repurposed**: its entire subject was `tools/install_sss.py`, deleted with the other two fake installers, and keeping it with the installer calls stubbed would have scored in the receipt exactly like a working gate while inspecting nothing. |
-| deployed | **yes.** `WPatch.asi` sha256[:16] `c23a3c782e8338b5`; the game folder holds THIS build. **ONE** INI divergence is declared and intentional: `Diagnostics=1` (template ships `0`), and it is **required**, not a preference: `main.cpp:328` only calls `wp_patch_gfx_install` when it is on, so at 0 there is no census at all. `ClampBodyPartIndex` now reads `1` in BOTH files and `DumpDecodedOodle` reads `0` in both, so neither is a divergence any more. An earlier revision of this row claimed three divergences and asserted `ClampBodyPartIndex=0` with "the shipped file really does read `0`, so any note claiming it is now `1` is wrong", that assertion was true when written and is **false against both files today**; read the two files rather than this row. |
+| gates | **66 of 66 gates passed**, `ALL-STATIC-GATES-PASSED` (re-run 2026-10-05, after the 2D-route retirement dropped G39: see below). That number describes the last full run, before `reshade/` was removed; the ReShade effect gates went with it, so the suite now runs 47 gates and this receipt has not been regenerated. The count fell from 67 because `G39 sss installer against scratch copies` was **removed, not repurposed**: its entire subject was `tools/install_sss.py`, deleted with the other two fake installers, and keeping it with the installer calls stubbed would have scored in the receipt exactly like a working gate while inspecting nothing. |
+| deployed | **no.** The game install is not present on the machine that built this, so nothing was copied into a game folder; `WPatch.asi` sha256[:16] `ed10c92e311d5921` is the build, not a deployed copy. **ONE** INI divergence is declared and intentional: `Diagnostics=1` (template ships `0`), and it is **required**, not a preference: `main.cpp:328` only calls `wp_patch_gfx_install` when it is on, so at 0 there is no census at all. `ClampBodyPartIndex` now reads `1` in BOTH files and `DumpDecodedOodle` reads `0` in both, so neither is a divergence any more. An earlier revision of this row claimed three divergences and asserted `ClampBodyPartIndex=0` with "the shipped file really does read `0`, so any note claiming it is now `1` is wrong", that assertion was true when written and is **false against both files today**; read the two files rather than this row. |
 | movie keys | `SkipIntroMovies=1`, `IntroWindowSeconds=90`, `SkipMovieNames=None`: armed, and the reason for the next boot |
 
 ### What the next boot is for
@@ -86,7 +86,7 @@ which is the rollback for this one feature.
 
 ```
 WPatch 0.15.0
-self: build id=0x49ee3777 ...                         <- the current build
+self: build id=0xe35f55e1 ...                         <- the current build
 selftest: done - 1155 passed, 0 failed
 ```
 

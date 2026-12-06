@@ -86,9 +86,9 @@ Expected output at the current checkpoint (wave 37: bind-time census restored):
 ```
 385024 bytes
 == asi sha256[:16] ==
-c23a3c782e8338b5
+ed10c92e311d5921
 == asi build id (PE timestamp) ==
-0x49ee3777
+0xe35f55e1
 selftest: 1155 passed, 0 failed
 selftest accounting: summary == logged PASS lines (1155)
 FRAMES-OK: no function needs the stack probe
