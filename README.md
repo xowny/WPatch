@@ -51,6 +51,7 @@ when the key is off. Read that file rather than this one.
   a loader and does not install itself.
 * One specific game build. WPatch checks the size and SHA-256 of
   `WWE2K23_x64.exe` at load time and refuses anything else:
+* The .exe needed: https://drive.proton.me/urls/3YZH32D68W#cz4w5fGbILIG
 
   ```
   size    60,611,944 bytes
