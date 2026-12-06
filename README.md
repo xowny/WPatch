@@ -52,7 +52,6 @@ when the key is off. Read that file rather than this one.
 * One specific game build. WPatch checks the size and SHA-256 of
   `WWE2K23_x64.exe` at load time and refuses anything else:
 
-
   ```
   size    60,611,944 bytes
   sha256  5f299830ab7d5b92433fbd5ac78f03397047bff2b76d0f89918aff31ebd35eb4
