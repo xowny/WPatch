@@ -1,0 +1,45 @@
+# Build output
+build/
+*.obj
+*.pdb
+*.lib
+*.exp
+*.ilk
+*.asi
+*.dll
+*.exe
+
+# Reverse-engineering workspace. Large, and it holds extracted game data that
+# must not be redistributed. The INI snapshots are the one exception: the
+# INI prose gate compares the shipped file against them.
+analysis/*
+!analysis/ini-snapshots/
+backup/
+testrun/
+testrun2/
+
+# Local tool and agent state
+.serena/
+.workflow/
+.unlazy/
+__pycache__/
+*.pyc
+*.pkl
+docs/goals/**/.goalbuddy-board/
+
+# Run logs and scratch
+*.log
+*.tmp
+*.bak
+*.bak-*
+*.orig
+WPatch.ini.diag-*
+WPatch.ini.shipped-*
+
+# Stray build debris in the repository root
+-Fo
+40
+55
+this
+t1.lib
+t2.lib
